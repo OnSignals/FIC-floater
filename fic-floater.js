@@ -153,8 +153,8 @@ class FICFloater {
 
     this.pathEnableList = ['/'];
 
-    this.url = "https://open.spotify.com/playlist/7ii9SheJP6YvsXYTtqfgVx";
-    this.title = "FC Sounds – November 26";
+    this.url = "https://open.spotify.com/playlist/0QGsLXoOceYM8eKTxbsjxp";
+    this.title = "FC Sounds – December 26";
 
     this.initialDelay = 1000;
     this.scrollThreshold = 200;
